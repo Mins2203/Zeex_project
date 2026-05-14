@@ -1,0 +1,17 @@
+{
+  "Rules": [
+    {
+      "ID": "snapshots-ia-then-delete",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "snapshots/" },
+      "Transitions": [{ "Days": 7, "StorageClass": "STANDARD_IA" }],
+      "Expiration": { "Days": 30 }
+    },
+    {
+      "ID": "logs-retain-30d",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "logs/" },
+      "Expiration": { "Days": 30 }
+    }
+  ]
+}

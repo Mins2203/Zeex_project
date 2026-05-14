@@ -1,0 +1,57 @@
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Python virtual environments / installed libraries
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+
+# Node / Next.js installed libraries and build outputs
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+
+# Logs and runtime output
+*.log
+logs/
+snapshots/
+backend/logs/
+backend/snapshots/
+
+# Local env, secrets, and machine-specific config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+backend/config.yaml
+backend/users.json
+frontend/.env.local
+
+# Local/generated ML artifacts
+backend/encodings.pkl
+backend/models/*.pt
+backend/models/*.onnx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

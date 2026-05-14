@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "role": "admin",
+      "password_hash": "REPLACE_WITH_BCRYPT_HASH"
+    },
+    {
+      "username": "viewer",
+      "role": "viewer",
+      "password_hash": "REPLACE_WITH_BCRYPT_HASH"
+    }
+  ],
+  "_note": "Copy this file to users.json, then replace each password_hash. Generate hashes with: python -c \"from passlib.hash import bcrypt; print(bcrypt.hash('YOUR_PASSWORD'))\""
+}
